@@ -3031,9 +3031,9 @@ CREATE TABLE speedrun_links (
         pbs TEXT,
         synced_at DATETIME
     );
-INSERT INTO "speedrun_links" VALUES(2,15,'8deek7mj','Insidioussss_','https://www.speedrun.com/users/Insidioussss_','linked','moderator','2026-11-14 10:14:05.483524','2026-11-14 10:16:15.779207',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 30, "seconds": 1291, "date": "2026-09-25", "url": "https://www.speedrun.com/sekiro/runs/ylwxx3nz"}, {"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 99, "seconds": 1839, "date": "2026-11-16", "url": "https://www.speedrun.com/sekiro/runs/yl83dv3z"}]','2026-12-11 23:35:33.844445');
-INSERT INTO "speedrun_links" VALUES(3,1,'j9pl7gox','Riyu','https://www.speedrun.com/users/Riyu','linked','moderator','2026-11-14 10:22:31.452543','2026-11-14 10:22:49.409172',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 283, "seconds": 2108, "date": "2024-05-15", "url": "https://www.speedrun.com/sekiro/runs/zgllok0m"}]','2026-12-12 00:08:31.765845');
-INSERT INTO "speedrun_links" VALUES(4,8,'jn62014x','kellyskater','https://www.speedrun.com/users/kellyskater','linked','moderator','2026-11-20 02:04:38.703016','2026-11-30 23:24:30.500586',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 18, "seconds": 1174, "date": "2026-07-25", "url": "https://www.speedrun.com/sekiro/runs/mkn8px3m"}]','2026-12-12 00:08:31.712316');
+INSERT INTO "speedrun_links" VALUES(2,15,'8deek7mj','Insidioussss_','https://www.speedrun.com/users/Insidioussss_','linked','moderator','2026-11-14 10:14:05.483524','2026-11-14 10:16:15.779207',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 30, "seconds": 1291, "date": "2026-09-25", "url": "https://www.speedrun.com/sekiro/runs/ylwxx3nz"}, {"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 99, "seconds": 1839, "date": "2026-11-16", "url": "https://www.speedrun.com/sekiro/runs/yl83dv3z"}]','2026-12-13 00:31:44.851514');
+INSERT INTO "speedrun_links" VALUES(3,1,'j9pl7gox','Riyu','https://www.speedrun.com/users/Riyu','linked','moderator','2026-11-14 10:22:31.452543','2026-11-14 10:22:49.409172',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 283, "seconds": 2108, "date": "2024-05-15", "url": "https://www.speedrun.com/sekiro/runs/zgllok0m"}]','2026-12-12 07:32:00.172626');
+INSERT INTO "speedrun_links" VALUES(4,8,'jn62014x','kellyskater','https://www.speedrun.com/users/kellyskater','linked','moderator','2026-11-20 02:04:38.703016','2026-11-30 23:24:30.500586',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 18, "seconds": 1174, "date": "2026-07-25", "url": "https://www.speedrun.com/sekiro/runs/mkn8px3m"}]','2026-12-12 07:32:00.479522');
 CREATE TABLE tags (
         id INTEGER PRIMARY KEY,
         name VARCHAR(80) NOT NULL,
@@ -3064,8 +3064,6 @@ CREATE TABLE uploads (
         height INTEGER,
         created_at DATETIME NOT NULL
     );
-INSERT INTO "uploads" VALUES(1,'8cbc3810eb015b3c563c313dbb36e90e.webp','post',1,45562,1600,763,'2026-11-12 05:27:19.471681');
-INSERT INTO "uploads" VALUES(2,'aa21255053a24695e551d14468bfac66.webp','post',1,15470,300,413,'2026-11-13 02:48:59.939101');
 INSERT INTO "uploads" VALUES(3,'07172fd90b9a570564ef54c9d76f86dd.webp','post',2,195470,1600,900,'2026-11-13 21:13:39.513379');
 INSERT INTO "uploads" VALUES(4,'3ccc39992eb9afd0602751c2b1590313.webp','post',2,312968,1600,900,'2026-11-13 21:13:56.300274');
 INSERT INTO "uploads" VALUES(5,'203e565aca801028d2551df6db7ab600.webp','post',2,228806,1600,900,'2026-11-13 21:14:10.170766');
