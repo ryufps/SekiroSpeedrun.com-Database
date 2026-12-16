@@ -3016,7 +3016,40 @@ Thanks to XeroGoesFast for authoring the original LiveSplit guide.
 Thanks to B3LYP for releasing the initial Sekiro timer plugin for LiveSplit.
 Thanks to RefinedHornet for contributions to the old Sekiro timer.
 Thanks to CapitaineToinon for contributions to the old Sekiro timer.
-Thanks to Wasted for revolutionizing the Sekiro plugin with the SoulSplitter project.',1,2,'2026-12-02 18:40:21.813461','pending','2026-12-02 18:40:21.811899',NULL,NULL,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
+Thanks to Wasted for revolutionizing the Sekiro plugin with the SoulSplitter project.',1,2,'2026-12-02 18:40:21.813461','approved','2026-12-02 18:40:21.811899','2026-12-15 15:10:57.107145',2,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
+INSERT INTO "pending_edits" VALUES(67,72,'Dead Angle','## Dead angle
+
+A dead angle is a common mechanic that can happen coincidentally or can be performed intentionally to prevent the enemy from blocking/deflecting attacks. Most player attacks send an attack signal out in front of them shortly before the attack deals damage. Enemies who receive the attack signal will in turn raise their guard to block or deflect the attack. If the player is not facing the enemy when the attack signal is sent, then the attack signal will miss and the enemy will never raise their guard to defend themselves. The goal of an intentional dead angle is to have the attack signal miss and still hit the enemy with the attack to deal damage.
+
+The most common way Dead Angles are used are when attack strafing around enemies. This both positions you favourable to avoid attacks and sets you up to do more dead angled attacks by hitting the enemy in the back. This requires the player to deliberately aim their attacks away from the enemy in order to successfully dead angle.
+
+## 180 Dead Angle
+
+180 Dead Angle, or 180 for short, is where instead of facing a specific angle, you perform a 180 degree turn away from the enemy during the attack to make the attack signal miss. A few frames afterwards, you turn 180 degrees back to face the enemy and hit them.
+
+There are different 180 Dead Angle variations. Mainly because each of the player''s attack animations has its own attack signal timing and turning capabilities. Some attack animations do not allow the player to turn while the attack signal is being sent, which makes successfully dead angling the enemy difficult. In these situations, use of the different 180 variations together with clever positioning must be employed.
+
+### Block-hit 180 Dead Angle
+
+A Block-hit 180 Dead Angle uses the attack animation produced by pressing block and then attack with no Combat Art equipped. It is usually followed up by doing another attack immediately afterwards, without pressing block, with a 180 deadangle. This pattern of 2 attacks can be repeated as long as the enemy allows. Block, attack, turn away from enemy, turn to face enemy, attack, turn away from enemy, turn to face enemy. 
+
+### Crouch 180 Dead Angle
+
+A Crouch 180 Dead Angle uses the attack animation you get by attacking while crouching. It is usually followed up by doing another attack immediately afterwards, without crouching, with a 180 deadangle. This pattern of 2 attacks can be repeated as long as the enemy allows. Crouch, attack, turn away from enemy, turn to face enemy, attack, turn away from enemy, turn to face enemy. 
+
+## Dead Range
+
+A Dead Ranged attack is like a Dead Angled attack, but instead of using an angle the enemy won''t respond to, you use a distance from which they can''t detect your attack. Dead Ranged attacks are usually aimed directly at the enemy, with no turning or angling involved, where you use the maximum range of your attack''s reach to him the enemy.
+
+It is most commonly used when sprinting at an enemy where the sprint attack can be started early enough that the enemy won''t come into your reach until the attack signal is over. Such as when starting a boss fight. However, some enemies can be dead ranged while both the player and enemy stand still if they are the perfect distance apart. The most notable example of that is Great Shinobi - Owl.
+
+## Common Use Cases
+Dead Angles can be seen all throughout Sekiro speedruns, but the most prominent examples are:
+* Genichiro corner cheese/Walk My Geni strat
+* Emma, the Gentle Blade 180 strat
+* Snake Eyes corner cheese/180 strat
+* Lone Shadow Longswordsman corner cheese strat
+* Owl corner cheese strat',4,2,'2026-12-15 15:07:10.870131','approved','2026-12-15 15:07:10.868445','2026-12-15 15:10:35.373951',2,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
 CREATE TABLE speedrun_links (
         id INTEGER PRIMARY KEY,
         user_id INTEGER NOT NULL UNIQUE REFERENCES users(id),
@@ -3031,9 +3064,9 @@ CREATE TABLE speedrun_links (
         pbs TEXT,
         synced_at DATETIME
     );
-INSERT INTO "speedrun_links" VALUES(2,15,'8deek7mj','Insidioussss_','https://www.speedrun.com/users/Insidioussss_','linked','moderator','2026-11-14 10:14:05.483524','2026-11-14 10:16:15.779207',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 30, "seconds": 1291, "date": "2026-09-25", "url": "https://www.speedrun.com/sekiro/runs/ylwxx3nz"}, {"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 99, "seconds": 1839, "date": "2026-11-16", "url": "https://www.speedrun.com/sekiro/runs/yl83dv3z"}]','2026-12-13 21:25:22.617808');
+INSERT INTO "speedrun_links" VALUES(2,15,'8deek7mj','Insidioussss_','https://www.speedrun.com/users/Insidioussss_','linked','moderator','2026-11-14 10:14:05.483524','2026-11-14 10:16:15.779207',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 99, "seconds": 1839, "date": "2026-11-16", "url": "https://www.speedrun.com/sekiro/runs/yl83dv3z"}, {"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 22, "seconds": 1249, "date": "2026-12-03", "url": "https://www.speedrun.com/sekiro/runs/zg5kqdey"}]','2026-12-15 18:24:53.071582');
 INSERT INTO "speedrun_links" VALUES(3,1,'j9pl7gox','Riyu','https://www.speedrun.com/users/Riyu','linked','moderator','2026-11-14 10:22:31.452543','2026-11-14 10:22:49.409172',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 283, "seconds": 2108, "date": "2024-05-15", "url": "https://www.speedrun.com/sekiro/runs/zgllok0m"}]','2026-12-14 15:28:09.747284');
-INSERT INTO "speedrun_links" VALUES(4,8,'jn62014x','kellyskater','https://www.speedrun.com/users/kellyskater','linked','moderator','2026-11-20 02:04:38.703016','2026-11-30 23:24:30.500586',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 18, "seconds": 1174, "date": "2026-07-25", "url": "https://www.speedrun.com/sekiro/runs/mkn8px3m"}]','2026-12-13 20:29:15.405927');
+INSERT INTO "speedrun_links" VALUES(4,8,'jn62014x','kellyskater','https://www.speedrun.com/users/kellyskater','linked','moderator','2026-11-20 02:04:38.703016','2026-11-30 23:24:30.500586',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 18, "seconds": 1174, "date": "2026-07-25", "url": "https://www.speedrun.com/sekiro/runs/mkn8px3m"}]','2026-12-15 20:24:42.588823');
 CREATE TABLE tags (
         id INTEGER PRIMARY KEY,
         name VARCHAR(80) NOT NULL,
@@ -3328,10 +3361,7 @@ LiveSplit is a timer program for speedrunners that is both easy to use and full 
 
 You can download the latest version of LiveSplit [here](https://livesplit.org/). The downloaded file will have to be extracted and the folder placed somewhere you will remember.
 
-Right clicking the LiveSplit window and going to settings allows you to edit various settings. it''s highly recommended to enable Global Hotkeys, as this allows you to split, reset, undo split and skip split while in-game. You can also change the keybinds while you''re here.
-![image](https://i.imgur.com/RezD2Uy.png)
-
-Note: The numpad buttons won''t work while shift is pressed. This is good to know if you play with keyboard and mouse and use shift to sprint, as you won''t be able to manual split/reset/undo/skip while holding shift. But that should be fine thought, since most players will use autosplitting.
+Right clicking the LiveSplit window and going to settings allows you to edit various settings. it''s highly recommended to enable Global Hotkeys, as this allows you to split, reset, undo split and skip split while in-game. You can also change the keybinds while you''re here.![image](https://i.imgur.com/RezD2Uy.png)Note: The numpad buttons won''t work while shift is pressed. This is good to know if you play with keyboard and mouse and use shift to sprint, as you won''t be able to manual split, reset, undo, skip etc. while holding shift. This is not a problem if you plan to use autosplits (which is highly recommended).
 
 ## SoulSplitter
 SoulSplitter is a LiveSplit plugin developed by [Wasted](/wiki/wasted) that is designed to provide autosplitting and timekeeping across all the FromSoftware games available on PC. It is also the official leaderboard timer for Sekiro speedruns and includes various fixes that the community has agreed upon. Enabling it and using it is **required** for PC speedrun leaderboard submissions.
@@ -3357,14 +3387,13 @@ SoulSplitter''s included mods and fixes:
 
 ### How to Setup LiveSplit for Speedrunning (SoulSplitter Setup)
 Read section above about LiveSplit and LiveSplit installation first.
+
 1. Open LiveSplit, right-click it and select Edit Splits.
-2. Find Sekiro in the Game Name Field.
-![image](https://i.imgur.com/amQ9HMr.png)
-3. Activate the integrated game time component.
-![image](https://i.imgur.com/R1d3TTL.png)
-4. Right-click LiveSplit and select Compare Against --> Game Time.
-![image](https://i.imgur.com/J6yByQy.png)
+2. Find Sekiro in the Game Name Field.![image](https://i.imgur.com/amQ9HMr.png)
+3. Activate the integrated game time component.![image](https://i.imgur.com/R1d3TTL.png)
+4. Right-click LiveSplit and select Compare Against --&gt; Game Time.![image](https://i.imgur.com/J6yByQy.png)
 5. Done!
+
 
 ## In-Game Time (IGT)
 Sekiro has a built in timer, usually referred to as IGT (In-Game Time or In-Game Timer). However, the default behavior of it is not ideal. Its biggest problem is that there''s an issue with the way the time is incremented, which makes the timer count at a rate that is both slower than real time is supposed to run and hardware dependent in an unfair way.
@@ -3374,7 +3403,8 @@ The community has solved this on PC with the IGT Fix by B3LYP. The fixed version
 For the leaderboards, PC runs use modified IGT through LiveSplit, while console runs use the default IGT.
 
 ## Autosplitting
-With SoulSplitter activated in the Edit Splits menu, you can make custom autosplits. The autosplitter gives the user freedom to setup autosplit triggers for almost anything in the game, allowing you to customize them to how you see fit. Most beginners will want to download a pre-configured .lss split file that has everything already set up and running. Below is a section on where to download splits of other players.
+
+With SoulSplitter activated in the Edit Splits menu, you can make custom autosplits. The autosplitter gives the user freedom to setup autosplit triggers for almost anything in the game, allowing you to customize them to how you see fit. Most beginners will want to [download a pre-configured .lss split file](/wiki/livesplit#downloading-splits) that has everything already set up and running.
 
 ### How to Create Autosplits
 to be added
@@ -3383,12 +3413,17 @@ to be added
 to be added
 
 ### What Makes a Good Autosplit?
-Generally speaking, you should make a split where ever you feel like it. However, there are some considerations you should make to get the most out of LiveSplit. LiveSplit is supposed to enhance your progress as a player. It''s not supposed to be an obstacle you have to wrestle with.
 
-* Consider splitting in the same places as others, so that you can compare with them more easily to better tell where you could save time. Below is a section that explains how to download the splits that other players use.
-* Always test newly added autosplits before doing a run.
-* Place autosplits at bottlenecks and be careful of autosplit points that can vary. An example is splitting on Gyoubu kill. If Gyoubu is killed close to where you need to go, then the next split will be shorter, and if he is killed far from where you need to go, then the next split will be longer. This is why most people choose to split on opening the gate after killing Gyoubu in glitchless, instead of splitting directly on kill. The door is a bottleneck that you have to go through (unless you''re doing [AP1 Bull](/wiki/attack-power-1-bull).
-* Consider the precision of the autosplit you have made. The autosplitter itself is precise and accurate, but some in-game things aren''t. This is an extension of the point above, but applies more to how you choose to implement the split rather than where you place it. You can never have a precise split on Gyoubu kill, but it''s possible to have an imprecise autosplit on a spot that should otherwise be a good point to split at. Such as if you have a position split with a way too large size, or a size so small that you may run by it and miss it entirely. Test the autosplit to make sure it always triggers at the same point/time.
+Generally speaking, you should make a split where ever you feel like it. However, there are some considerations you should make to get the most out of LiveSplit.
+
+* Consider splitting in the same places as others, so that you can compare with them more easily to better tell where you could save time.
+* Always test newly added autosplits.
+* Place autosplits at bottlenecks. Autosplits should be in places that are unavoidable, so that they always trigger.
+* Avoid autosplits that can vary. Sometimes, depending on how one part of the run went, it can influence the next part. The best example is if you kill Gyoubu close to the fogwall, then you only have to run a little bit, where as if you kill him far away, you need to run longer. Placing the autosplit on Gyoubu kill would be a mistake because the Blazing bull split length will then be influenced by where in the arena you killed Gyoubu. It is better to place the autosplit on opening the Ashina Castle Gate instead.
+
+
+* Prefer loading screen, door opening and position autosplits. Usually the main bottleneck and thing that can vary from run to run, is where the player is when completing an objective. Therefore it is usually preferred to use something like a loading screen, the opening of a door or position split rather than a split on killing a boss, for example.
+
 
 ## Downloading Splits
 Some premade .lss split files with autosplits can be downloaded [here](https://www.speedrun.com/sekiro/resources).
@@ -3402,17 +3437,15 @@ The most popular program for recording and livestreaming is [Open Broadcaster So
 
 To make a Game Capture Source in OBS:
 
-1. Press the + in the Sources box and choose Game Capture Source. Shown below:
-![image](https://www.speedrun.com/static/blob/rz2x1ke0.png)
+1. Press the + in the Sources box and choose Game Capture Source. Shown below:![image](https://www.speedrun.com/static/blob/rz2x1ke0.png)Game Capture will only show the game, therefore we need to add a separate Source for LiveSplit itself. For capturing LiveSplit, we use a Window Capture Source.
 
-Game Capture will only show the game, therefore we need to add a separate Source for LiveSplit itself. For capturing LiveSplit, we use a Window Capture Source.
 
-2. Add the Window Capture in the same way you added the Game Capture in the step above (make sure that LiveSplit is open while doing this).
 
-3. After naming it, the following window will appear. Select LiveSplit as the window.
-![image](https://www.speedrun.com/static/blob/qzp2mle3.png)
+2) Add the Window Capture in the same way you added the Game Capture in the step above (make sure that LiveSplit is open while doing this).
 
-I recommend setting the **"Window Match Priority"** to **"Match title, otherwise find window of same executable"**. This ensures that the Source will exclusively look for the LiveSplit window to capture.
+3) After naming it, the following window will appear. Select LiveSplit as the window.![image](https://www.speedrun.com/static/blob/qzp2mle3.png)I recommend setting the **"Window Match Priority"** to **"Match title, otherwise find window of same executable"**. This ensures that the Source will exclusively look for the LiveSplit window to capture.
+
+
 
 4. Done!
 
@@ -3420,22 +3453,21 @@ I recommend setting the **"Window Match Priority"** to **"Match title, otherwise
 The usual way that people make LiveSplit transparent is through a filter in OBS, which will only make it look transparent in the recording and NOT for you. Alternatively, you can use the Transparent LiveSplit fork, which makes LiveSplit''s own background transparent, instead of filtering it out in the recording.
 
 Follow the tutorial below to make LiveSplit transparent in the recording (not needed if using the Transparent LiveSplit fork).
-1. **You want to use a black background on LiveSplit. Do not use a color like green, blue or anything like that**, as this will mess with the other elements. Using the default black/dark grey background works as well.
-![image](https://www.speedrun.com/static/blob/rz2x18e0.png)
 
-The background color can be changed in layout settings.
-![image](https://www.speedrun.com/static/blob/yzrrgjz4.png)
+1. **You want to use a black background on LiveSplit. Do not use a color like green, blue or anything like that**, as this will mess with the other elements. Using the default black/dark grey background works as well.![image](https://www.speedrun.com/static/blob/rz2x18e0.png)The background color can be changed in layout settings.![image](https://www.speedrun.com/static/blob/yzrrgjz4.png)
 
-2. Right click the Window Capture you created for LiveSplit (mine is called Splits) and press Filters.
-![image](https://www.speedrun.com/static/blob/5e1kpvn0.png)
 
-3. Add a **Color Key** (not a Chroma Key). Set the type to Custom Colour and choose black. Then finally, adjust the Similarity slider until the background disappears. You will get the best looking result with a solid black LiveSplit background.
-![image](https://www.speedrun.com/static/blob/xz0og0zl.png)
 
-4. Done!
+2) Right click the Window Capture you created for LiveSplit (mine is called Splits) and press Filters.![image](https://www.speedrun.com/static/blob/5e1kpvn0.png)
+
+3) Add a **Color Key** (not a Chroma Key). Set the type to Custom Colour and choose black. Then finally, adjust the Similarity slider until the background disappears. You will get the best looking result with a solid black LiveSplit background.![image](https://www.speedrun.com/static/blob/xz0og0zl.png)
+
+4) Done!
+
 
 ## Troubleshooting
-If you have issues with the timer not automatically starting or not correctly showing the game time, make sure you are comparing against Game Time. Otherwise try restarting Sekiro and waiting 5-10 seconds for SoulSplitter to properly attach to the game, then test again. If that doesn''t work try restarting LiveSplit or your PC.
+
+If you have issues with the timer not automatically starting or not correctly showing the game time, make sure you are comparing against Game Time.![image](https://i.imgur.com/J6yByQy.png)Otherwise, try restarting Sekiro (keep LiveSplit open) and waiting 5-10 seconds before testing again. If it still doesn''t work, then try restarting LiveSplit or your PC.
 
 If you need help feel free to ask in the #support channel on the [Sekiro Speedrunning Discord server](https://discord.gg/A7kWEPkKEq).
 
@@ -3461,7 +3493,7 @@ Thanks to XeroGoesFast for authoring the original LiveSplit guide.
 Thanks to B3LYP for releasing the initial Sekiro timer plugin for LiveSplit.
 Thanks to RefinedHornet for contributions to the old Sekiro timer.
 Thanks to CapitaineToinon for contributions to the old Sekiro timer.
-Thanks to Wasted for revolutionizing the Sekiro plugin with the SoulSplitter project.','approved',NULL,NULL,NULL,1,2,'2026-03-10 20:21:52.467295','2026-11-02 13:48:26.281181','livesplit',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
+Thanks to Wasted for revolutionizing the Sekiro plugin with the SoulSplitter project.','approved',NULL,NULL,NULL,1,2,'2026-03-10 20:21:52.467295','2026-12-15 15:10:57.104597','livesplit',NULL,NULL,NULL,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "wiki_pages" VALUES(11,'Delayed Jump','## Delayed Jump
 A Delayed Jump is a jump done at the very last moment possible when going off a ledge, in a way that makes you do the jump after having already fallen off the ledge. This type of jump allows the player to gain more distance than a standard jump.
 
@@ -4184,22 +4216,29 @@ INSERT INTO "wiki_pages" VALUES(71,'UmN1k','## UmN1k
 UmN1k is a Sekiro Glitch Hunter.','approved',NULL,NULL,NULL,2,2,'2026-09-20 07:01:21.644759','2026-09-20 07:01:26.589771','umn1k',NULL,'2026-09-20 07:01:26.594788',2,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
 INSERT INTO "wiki_pages" VALUES(72,'Dead Angle','## Dead angle
 
-Dead angle is a common mechanic that can happen coincidentally or can be performed intentionally to prevent the enemy from blocking/deflecting attacks. Player attacks send an attack signal in front of them right before the damage hitbox spawns. Enemies who receive this attack signal will in turn raise their guard to block/deflect. If the player is turned away from the enemy when the attack signal is sent, then the attack will be a dead angle and will directly hit for vitality damage.
+A dead angle is a common mechanic that can happen coincidentally or can be performed intentionally to prevent the enemy from blocking/deflecting attacks. Most player attacks send an attack signal out in front of them shortly before the attack deals damage. Enemies who receive the attack signal will in turn raise their guard to block or deflect the attack. If the player is not facing the enemy when the attack signal is sent, then the attack signal will miss and the enemy will never raise their guard to defend themselves. The goal of an intentional dead angle is to have the attack signal miss and still hit the enemy with the attack to deal damage.
 
-## Corner Cheeses
-The most popular type of Dead Angle is a corner cheese, with the most known example being Genichiro Corner Cheese, where the player gets an enemy stuck in a corner and attacks a wall next to them with the hitbox hitting the enemy.
+The most common way Dead Angles are used are when attack strafing around enemies. This both positions you favourable to avoid attacks and sets you up to do more dead angled attacks by hitting the enemy in the back. This requires the player to deliberately aim their attacks away from the enemy in order to successfully dead angle.
 
 ## 180 Dead Angle
-180 Dead Angle, or 180 for short, is done by first getting an attack blocked by an enemy, queuing up another attack, turning away from the enemy during the attack animation and turning back to face them at the end of it. It is most commonly used in fights with Snake Eyes and Emma, the Gentle Blade.
 
-## Block 180 Dead Angle
-Block 180 Dead Angle uses the attack animation triggered by trying to use a Combat Art with none equipped (pressing attack while blocking) and doing the same turn as in a regular 180 Dead Angle.
+180 Dead Angle, or 180 for short, is where instead of facing a specific angle, you perform a 180 degree turn away from the enemy during the attack to make the attack signal miss. A few frames afterwards, you turn 180 degrees back to face the enemy and hit them.
 
-## Crouch 180 Dead Angle
-Crouch 180 Dead Angle uses the attack animation triggered by attacking while in the crouched state and doing the same turn as in a regular 180 Dead Angle.
+There are different 180 Dead Angle variations. Mainly because each of the player''s attack animations has its own attack signal timing and turning capabilities. Some attack animations do not allow the player to turn while the attack signal is being sent, which makes successfully dead angling the enemy difficult. In these situations, use of the different 180 variations together with clever positioning must be employed.
+
+### Block-hit 180 Dead Angle
+
+A Block-hit 180 Dead Angle uses the attack animation produced by pressing block and then attack with no Combat Art equipped. It is usually followed up by doing another attack immediately afterwards, without pressing block, with a 180 deadangle. This pattern of 2 attacks can be repeated as long as the enemy allows. Block, attack, turn away from enemy, turn to face enemy, attack, turn away from enemy, turn to face enemy. 
+
+### Crouch 180 Dead Angle
+
+A Crouch 180 Dead Angle uses the attack animation you get by attacking while crouching. It is usually followed up by doing another attack immediately afterwards, without crouching, with a 180 deadangle. This pattern of 2 attacks can be repeated as long as the enemy allows. Crouch, attack, turn away from enemy, turn to face enemy, attack, turn away from enemy, turn to face enemy. 
 
 ## Dead Range
-Dead Range can be performed when being far from an enemy that can close the distance quickly. The player needs to queue up an attack at a moment when the enemy is too far away to receive the attack signal but will rush in just in time to get hit. For example, Dead Range can be used against Isshin Ashina''s opening attack, where Isshin does a quick dash attack to the player.
+
+A Dead Ranged attack is like a Dead Angled attack, but instead of using an angle the enemy won''t respond to, you use a distance from which they can''t detect your attack. Dead Ranged attacks are usually aimed directly at the enemy, with no turning or angling involved, where you use the maximum range of your attack''s reach to him the enemy.
+
+It is most commonly used when sprinting at an enemy where the sprint attack can be started early enough that the enemy won''t come into your reach until the attack signal is over. Such as when starting a boss fight. However, some enemies can be dead ranged while both the player and enemy stand still if they are the perfect distance apart. The most notable example of that is Great Shinobi - Owl.
 
 ## Common Use Cases
 Dead Angles can be seen all throughout Sekiro speedruns, but the most prominent examples are:
@@ -4207,7 +4246,7 @@ Dead Angles can be seen all throughout Sekiro speedruns, but the most prominent 
 * Emma, the Gentle Blade 180 strat
 * Snake Eyes corner cheese/180 strat
 * Lone Shadow Longswordsman corner cheese strat
-* Owl corner cheese strat','approved',NULL,NULL,NULL,4,8,'2026-09-22 11:00:42.167062','2026-09-30 05:05:48.711004','dead-angle',NULL,'2026-09-30 05:05:48.709111',2,NULL,'Dead Angle','## Dead angle
+* Owl corner cheese strat','approved',NULL,NULL,NULL,4,8,'2026-09-22 11:00:42.167062','2026-12-15 15:10:35.371225','dead-angle',NULL,'2026-09-30 05:05:48.709111',2,NULL,'Dead Angle','## Dead angle
 
 Dead angle is a common mechanic that allows the player to attack an enemy without them blocking, in turn dealing Vitality damage, by being turned away before or during an attack.
 
@@ -8866,6 +8905,171 @@ Here are the instructions for how to do various dialogue optimally. Depending on
 1. Talk to Owl.
 2. Insta cancel.
 3. Finished.',3,2,'2026-11-18 07:49:50.985121','',NULL,'edit',NULL);
+INSERT INTO "wiki_revisions" VALUES(131,72,'Dead Angle','## Dead angle
+
+Dead angle is a common mechanic that can happen coincidentally or can be performed intentionally to prevent the enemy from blocking/deflecting attacks. Player attacks send an attack signal in front of them right before the damage hitbox spawns. Enemies who receive this attack signal will in turn raise their guard to block/deflect. If the player is turned away from the enemy when the attack signal is sent, then the attack will be a dead angle and will directly hit for vitality damage.
+
+## Corner Cheeses
+The most popular type of Dead Angle is a corner cheese, with the most known example being Genichiro Corner Cheese, where the player gets an enemy stuck in a corner and attacks a wall next to them with the hitbox hitting the enemy.
+
+## 180 Dead Angle
+180 Dead Angle, or 180 for short, is done by first getting an attack blocked by an enemy, queuing up another attack, turning away from the enemy during the attack animation and turning back to face them at the end of it. It is most commonly used in fights with Snake Eyes and Emma, the Gentle Blade.
+
+## Block 180 Dead Angle
+Block 180 Dead Angle uses the attack animation triggered by trying to use a Combat Art with none equipped (pressing attack while blocking) and doing the same turn as in a regular 180 Dead Angle.
+
+## Crouch 180 Dead Angle
+Crouch 180 Dead Angle uses the attack animation triggered by attacking while in the crouched state and doing the same turn as in a regular 180 Dead Angle.
+
+## Dead Range
+Dead Range can be performed when being far from an enemy that can close the distance quickly. The player needs to queue up an attack at a moment when the enemy is too far away to receive the attack signal but will rush in just in time to get hit. For example, Dead Range can be used against Isshin Ashina''s opening attack, where Isshin does a quick dash attack to the player.
+
+## Common Use Cases
+Dead Angles can be seen all throughout Sekiro speedruns, but the most prominent examples are:
+* Genichiro corner cheese/Walk My Geni strat
+* Emma, the Gentle Blade 180 strat
+* Snake Eyes corner cheese/180 strat
+* Lone Shadow Longswordsman corner cheese strat
+* Owl corner cheese strat',4,2,'2026-12-15 15:10:35.372029','',NULL,'edit',NULL);
+INSERT INTO "wiki_revisions" VALUES(132,10,'LiveSplit','## LiveSplit
+LiveSplit is a timer program for speedrunners that is both easy to use and full of features.
+
+You can download the latest version of LiveSplit [here](https://livesplit.org/). The downloaded file will have to be extracted and the folder placed somewhere you will remember.
+
+Right clicking the LiveSplit window and going to settings allows you to edit various settings. it''s highly recommended to enable Global Hotkeys, as this allows you to split, reset, undo split and skip split while in-game. You can also change the keybinds while you''re here.
+![image](https://i.imgur.com/RezD2Uy.png)
+
+Note: The numpad buttons won''t work while shift is pressed. This is good to know if you play with keyboard and mouse and use shift to sprint, as you won''t be able to manual split/reset/undo/skip while holding shift. But that should be fine thought, since most players will use autosplitting.
+
+## SoulSplitter
+SoulSplitter is a LiveSplit plugin developed by [Wasted](/wiki/wasted) that is designed to provide autosplitting and timekeeping across all the FromSoftware games available on PC. It is also the official leaderboard timer for Sekiro speedruns and includes various fixes that the community has agreed upon. Enabling it and using it is **required** for PC speedrun leaderboard submissions.
+
+SoulSplitter''s included mods and fixes:
+* Timer auto start and stop
+
+* No intro movies mod
+
+* IGT fix by B3LYP
+
+* Cutscene blackscreen removal by Wasted
+
+* Autosplitting by Wasted
+
+* Event Flag logger and tracker by Wasted
+
+* Improved tutorial pop-up removal by Wasted
+
+* SteamID check bypass for save files by Uberhalit
+
+**Note: Do not use other versions of these mods for leaderboard submissions. Only use them as provided automatically through LiveSplit**.
+
+### How to Setup LiveSplit for Speedrunning (SoulSplitter Setup)
+Read section above about LiveSplit and LiveSplit installation first.
+1. Open LiveSplit, right-click it and select Edit Splits.
+2. Find Sekiro in the Game Name Field.
+![image](https://i.imgur.com/amQ9HMr.png)
+3. Activate the integrated game time component.
+![image](https://i.imgur.com/R1d3TTL.png)
+4. Right-click LiveSplit and select Compare Against --> Game Time.
+![image](https://i.imgur.com/J6yByQy.png)
+5. Done!
+
+## In-Game Time (IGT)
+Sekiro has a built in timer, usually referred to as IGT (In-Game Time or In-Game Timer). However, the default behavior of it is not ideal. Its biggest problem is that there''s an issue with the way the time is incremented, which makes the timer count at a rate that is both slower than real time is supposed to run and hardware dependent in an unfair way.
+
+The community has solved this on PC with the IGT Fix by B3LYP. The fixed version of IGT is usually referred to as modified In-Game Time, or mIGT for short. It has also been referred to as wIGT, or Wasted IGT, after Wasted took over maintaining and developing the Sekiro plugin, under the SoulSplitter project. Importantly, modified IGT is designed to run 1:1 with real time, assuming no game slowdowns due to lag or loading screens. Each second of actual gameplay equates to 1 second on the timer.
+
+For the leaderboards, PC runs use modified IGT through LiveSplit, while console runs use the default IGT.
+
+## Autosplitting
+With SoulSplitter activated in the Edit Splits menu, you can make custom autosplits. The autosplitter gives the user freedom to setup autosplit triggers for almost anything in the game, allowing you to customize them to how you see fit. Most beginners will want to download a pre-configured .lss split file that has everything already set up and running. Below is a section on where to download splits of other players.
+
+### How to Create Autosplits
+to be added
+
+### How to Find Event Flags (Event Flag Logger)
+to be added
+
+### What Makes a Good Autosplit?
+Generally speaking, you should make a split where ever you feel like it. However, there are some considerations you should make to get the most out of LiveSplit. LiveSplit is supposed to enhance your progress as a player. It''s not supposed to be an obstacle you have to wrestle with.
+
+* Consider splitting in the same places as others, so that you can compare with them more easily to better tell where you could save time. Below is a section that explains how to download the splits that other players use.
+* Always test newly added autosplits before doing a run.
+* Place autosplits at bottlenecks and be careful of autosplit points that can vary. An example is splitting on Gyoubu kill. If Gyoubu is killed close to where you need to go, then the next split will be shorter, and if he is killed far from where you need to go, then the next split will be longer. This is why most people choose to split on opening the gate after killing Gyoubu in glitchless, instead of splitting directly on kill. The door is a bottleneck that you have to go through (unless you''re doing [AP1 Bull](/wiki/attack-power-1-bull).
+* Consider the precision of the autosplit you have made. The autosplitter itself is precise and accurate, but some in-game things aren''t. This is an extension of the point above, but applies more to how you choose to implement the split rather than where you place it. You can never have a precise split on Gyoubu kill, but it''s possible to have an imprecise autosplit on a spot that should otherwise be a good point to split at. Such as if you have a position split with a way too large size, or a size so small that you may run by it and miss it entirely. Test the autosplit to make sure it always triggers at the same point/time.
+
+## Downloading Splits
+Some premade .lss split files with autosplits can be downloaded [here](https://www.speedrun.com/sekiro/resources).
+
+You can also use the website [therun.gg](https://therun.gg/games/Sekiro%3A%20Shadows%20Die%20Twice) to view and download the splits of other runners.
+
+When you download someone else''s splits, it can be a good idea to go to Edit Splits --> Other and then Clear History and Clear Times. This will reset all the stats and times from the splits.
+
+## Recording LiveSplit in Videos
+The most popular program for recording and livestreaming is [Open Broadcaster Software (OBS)](https://obsproject.com/). It allows adding multiple layers to your scene, where you would usually use a Game Capture for Sekiro with a Window Capture for LiveSplit put on top of it.
+
+To make a Game Capture Source in OBS:
+
+1. Press the + in the Sources box and choose Game Capture Source. Shown below:
+![image](https://www.speedrun.com/static/blob/rz2x1ke0.png)
+
+Game Capture will only show the game, therefore we need to add a separate Source for LiveSplit itself. For capturing LiveSplit, we use a Window Capture Source.
+
+2. Add the Window Capture in the same way you added the Game Capture in the step above (make sure that LiveSplit is open while doing this).
+
+3. After naming it, the following window will appear. Select LiveSplit as the window.
+![image](https://www.speedrun.com/static/blob/qzp2mle3.png)
+
+I recommend setting the **"Window Match Priority"** to **"Match title, otherwise find window of same executable"**. This ensures that the Source will exclusively look for the LiveSplit window to capture.
+
+4. Done!
+
+### Making LiveSplit Transparent
+The usual way that people make LiveSplit transparent is through a filter in OBS, which will only make it look transparent in the recording and NOT for you. Alternatively, you can use the Transparent LiveSplit fork, which makes LiveSplit''s own background transparent, instead of filtering it out in the recording.
+
+Follow the tutorial below to make LiveSplit transparent in the recording (not needed if using the Transparent LiveSplit fork).
+1. **You want to use a black background on LiveSplit. Do not use a color like green, blue or anything like that**, as this will mess with the other elements. Using the default black/dark grey background works as well.
+![image](https://www.speedrun.com/static/blob/rz2x18e0.png)
+
+The background color can be changed in layout settings.
+![image](https://www.speedrun.com/static/blob/yzrrgjz4.png)
+
+2. Right click the Window Capture you created for LiveSplit (mine is called Splits) and press Filters.
+![image](https://www.speedrun.com/static/blob/5e1kpvn0.png)
+
+3. Add a **Color Key** (not a Chroma Key). Set the type to Custom Colour and choose black. Then finally, adjust the Similarity slider until the background disappears. You will get the best looking result with a solid black LiveSplit background.
+![image](https://www.speedrun.com/static/blob/xz0og0zl.png)
+
+4. Done!
+
+## Troubleshooting
+If you have issues with the timer not automatically starting or not correctly showing the game time, make sure you are comparing against Game Time. Otherwise try restarting Sekiro and waiting 5-10 seconds for SoulSplitter to properly attach to the game, then test again. If that doesn''t work try restarting LiveSplit or your PC.
+
+If you need help feel free to ask in the #support channel on the [Sekiro Speedrunning Discord server](https://discord.gg/A7kWEPkKEq).
+
+### LiveSplit Error: "The Auto Splitter could not be activated"
+The most common cause of this error is that anti-virus will sometimes falsely flag SoulSplitter as an unwatend program and can quarantine the files without giving you a notification. [Here is the guide on how to create an anti-virus exclusion](https://soulsspeedruns.com/livesplit/#troubleshooting).
+
+### LiveSplit Error: "Incomplete installation. Missing files"
+Sometimes, the anti-virus fix isn''t enough. If you get an error about missing files, then you need to manually download the SoulSplitter component files from Github via the following steps:
+1. Close LiveSplit.
+2. Go to the [SoulSplitter Github downloads page](https://github.com/FrankvdStam/SoulSplitter/releases).
+3. Download the .zip file from whatever is the latest release (do not download the ones named "source code").
+4. Extract the .zip file.
+5. Navigate to your LiveSplit components folder.
+6. Drag the extracted files into the LiveSplit/components folder (replace files if asked).
+7. Apply the anti-virus fix explained [here](https://soulsspeedruns.com/livesplit/#troubleshooting).
+8. Done!
+
+## Extra Tools for LiveSplit
+to be added
+
+## Credits
+Thanks to XeroGoesFast for authoring the original LiveSplit guide.
+Thanks to B3LYP for releasing the initial Sekiro timer plugin for LiveSplit.
+Thanks to RefinedHornet for contributions to the old Sekiro timer.
+Thanks to CapitaineToinon for contributions to the old Sekiro timer.
+Thanks to Wasted for revolutionizing the Sekiro plugin with the SoulSplitter project.',1,2,'2026-12-15 15:10:57.105409','',NULL,'edit',NULL);
 CREATE UNIQUE INDEX ix_categories_slug ON categories (slug);
 CREATE UNIQUE INDEX ix_wiki_pages_slug ON wiki_pages (slug);
 CREATE UNIQUE INDEX ix_page_slug_redirects_old_slug ON page_slug_redirects (old_slug);
