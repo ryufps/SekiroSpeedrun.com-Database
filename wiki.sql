@@ -3064,9 +3064,9 @@ CREATE TABLE speedrun_links (
         pbs TEXT,
         synced_at DATETIME
     );
-INSERT INTO "speedrun_links" VALUES(2,15,'8deek7mj','Insidioussss_','https://www.speedrun.com/users/Insidioussss_','linked','moderator','2026-11-14 10:14:05.483524','2026-11-14 10:16:15.779207',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 101, "seconds": 1839, "date": "2026-11-16", "url": "https://www.speedrun.com/sekiro/runs/yl83dv3z"}, {"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 21, "seconds": 1239, "date": "2026-12-08", "url": "https://www.speedrun.com/sekiro/runs/m7kg8ewz"}]','2026-12-29 08:33:42.653985');
-INSERT INTO "speedrun_links" VALUES(3,1,'j9pl7gox','Riyu','https://www.speedrun.com/users/Riyu','linked','moderator','2026-11-14 10:22:31.452543','2026-11-14 10:22:49.409172',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 284, "seconds": 2108, "date": "2024-05-15", "url": "https://www.speedrun.com/sekiro/runs/zgllok0m"}]','2026-12-29 08:33:42.256808');
-INSERT INTO "speedrun_links" VALUES(4,8,'jn62014x','kellyskater','https://www.speedrun.com/users/kellyskater','linked','moderator','2026-11-20 02:04:38.703016','2026-11-30 23:24:30.500586',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 6, "seconds": 1131, "date": "2026-11-29", "url": "https://www.speedrun.com/sekiro/runs/zpjlppvz"}]','2026-12-30 01:54:53.241335');
+INSERT INTO "speedrun_links" VALUES(2,15,'8deek7mj','Insidioussss_','https://www.speedrun.com/users/Insidioussss_','linked','moderator','2026-11-14 10:14:05.483524','2026-11-14 10:16:15.779207',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 101, "seconds": 1839, "date": "2026-11-16", "url": "https://www.speedrun.com/sekiro/runs/yl83dv3z"}, {"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 21, "seconds": 1239, "date": "2026-12-08", "url": "https://www.speedrun.com/sekiro/runs/m7kg8ewz"}]','2026-12-30 19:33:17.364749');
+INSERT INTO "speedrun_links" VALUES(3,1,'j9pl7gox','Riyu','https://www.speedrun.com/users/Riyu','linked','moderator','2026-11-14 10:22:31.452543','2026-11-14 10:22:49.409172',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Glitchless"], "platform": "PC", "place": 284, "seconds": 2108, "date": "2024-05-15", "url": "https://www.speedrun.com/sekiro/runs/zgllok0m"}]','2026-12-30 19:33:16.899318');
+INSERT INTO "speedrun_links" VALUES(4,8,'jn62014x','kellyskater','https://www.speedrun.com/users/kellyskater','linked','moderator','2026-11-20 02:04:38.703016','2026-11-30 23:24:30.500586',1,'[{"category": "Shura", "category_id": "w20vw6zk", "rulesets": ["Restricted"], "platform": "PC", "place": 6, "seconds": 1131, "date": "2026-11-29", "url": "https://www.speedrun.com/sekiro/runs/zpjlppvz"}]','2026-12-30 19:33:16.479683');
 CREATE TABLE tags (
         id INTEGER PRIMARY KEY,
         name VARCHAR(80) NOT NULL,
@@ -4930,6 +4930,61 @@ This is usually achieved by posture breaking the target with a deflect or mikiri
 ## Genichiro & Isshin
 
 All versions of Genichiro and Isshin use the same animation when Vault-Over is used on them. The animation is a prolonged deathblowable state, during which you want to input a deathblow 167 frames after pressing jump in order to get the Double Deathblow. The trick is frame perfect.','approved',NULL,NULL,NULL,3,2,'2026-12-02 19:52:39.054333','2026-12-02 19:52:45.609034','double-deathblow','2026-12-02 19:52:39.053072','2026-12-02 19:52:45.608282',2,NULL,NULL,NULL,NULL,'',NULL,NULL,NULL,NULL,NULL);
+INSERT INTO "wiki_pages" VALUES(185,'Snake Skip','## Snake Skip
+
+Snake Skip is a skip that lets you get to the Sunken Valley Passage from the Sunken Valley Cavern in Senpou bypassing the need to go through the Gunfort.
+
+## Original Snake Skip
+
+The original Snake Skip involves deathblowing the Great Serpent from the Sunken Valley Cavern, but not taking the finisher deathblow and thus getting swallowed. After a cutscene, the player will appear in the Serpent''s Cave at the bottom of the Sunken Valley Passage.
+
+## Snake Skip Skip
+
+Snake Skip Skip lets you get from the Sunken Valley Cavern in Senpou to the Sunken Valley Passage without using the Great Serpent, which allows it to work on any version.
+
+### Snake Skip Skip (Standard Variation)
+
+Requires a precise setup, but is the fastest way of getting from the Sunken Valley Cavern in Senpou to the Sunken Valley Passage.
+
+[youtube]CZhAJBomdmQ[/youtube]
+
+### Snake Skip Skip With Contact Medicine
+
+Requires lowering your health and at least 1 [Contact Medicine](/wiki/contact-medicine) to then die mid-air, thus it is slower than the standard variation. This is an easier method, but if you fail, you need another Contact Medicine in order to try again.
+
+[youtube]HjAwCsztoJI[/youtube]
+
+## History
+
+Snake Skip was discovered early in the game''s history and was originally performed by being swallowed by the Great Serpent. That variation was patched with the 1.03 update. Immediately following the update, a new variation called Snake Skip Skip was discovered by Madinsane that was faster and worked on all versions. By that time, the skip was no longer relevant in the Any% speedrun due to the discovery of [Airswim](/wiki/airswim), but Snake Skip Skip continued to be used in Shura No Airswim and Immortal Severance No Airswim. Many years later, Woo Skip was found, which completely replaced Snake Skip Skip for World Record No Airswim speedruns.','approved',NULL,NULL,NULL,3,2,'2026-12-30 13:38:41.668162','2026-12-30 13:41:08.149808','snake-skip','2026-12-30 13:38:41.666947','2026-12-30 13:41:08.149244',2,NULL,'Snake Skip','## Snake Skip
+
+Snake Skip is a skip that lets you get to the Sunken Valley Passage from the Sunken Valley Cavern in Senpou bypassing the need to go through the Gunfort.
+
+## Original Snake Skip
+
+The original Snake Skip involves deathblowing on the Great Serpent from the Sunken Valley Cavern, but not taking the finisher deathblow and thus getting swallowed. After a cutscene, the player will appear in the Serpent''s Cave at the bottom of the Sunken Valley Passage.
+
+## Snake Skip Skip
+
+Snake Skip Skip lets you get from the Sunken Valley Cavern in Senpou to the Sunken Valley Passage without using the Great Serpent, which allows it to work on any version.
+
+Snake Skip Skip can be performed with Contact Medicine or without.
+
+### Snake Skip Skip (Standard Variation)
+
+Requires a precise setup, but is the fastest way of getting from the Sunken Valley Cavern in Senpou to the Sunken Valley Passage.
+
+[youtube]CZhAJBomdmQ[/youtube]
+
+### Snake Skip Skip With Contact Medicine
+
+Requires lowering your health and at least 1 Contact Medicine to then die mid-air, thus it is slower than the standard variation. This is an easier method, but if you fail, you need another Contact Medicine in order to try again.
+
+[youtube]HjAwCsztoJI[/youtube]
+
+## History
+
+Snake Skip was discovered early in the game''s history and was originally performed by being swallowed by the Great Serpent. That variation was patched with the 1.03 update. Immediately following the update, a new variation called Snake Skip Skip was discovered by Madinsane that was faster and worked on all versions. By that time, the skip was no longer relevant in the Any% speedrun due to the discovery of [Airswim](/wiki/airswim), but Snake Skip Skip continued to be used in Shura No Airswim and Immortal Severance No Airswim. Many years later, Woo Skip was found, which completely replaced Snake Skip Skip for World Record No Airswim speedruns.',3,'','',NULL,NULL,NULL,NULL);
 CREATE TABLE wiki_revisions (
 	id INTEGER NOT NULL, 
 	page_id INTEGER, 
